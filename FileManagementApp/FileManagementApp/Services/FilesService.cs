@@ -1,0 +1,163 @@
+﻿using System;
+using Azure.Core;
+using FileManagementApp.Models;
+using FileManagementApp.Util;
+using Microsoft.EntityFrameworkCore;
+
+namespace FileManagementApp.Services
+{
+    public class FilesService(AppDbContext context) : IFilesService
+    {
+        public async Task<List<Models.File>> GetMyFilesAsync(Guid userId)
+        {
+            var userExists = await context.Users.AnyAsync(u => u.Id == userId);
+            if (!userExists)
+            {
+                throw new KeyNotFoundException("User not found.");
+            }
+
+            var files = await context.FilePermissions
+                .Where(fp => fp.UserId == userId)
+                .Select(fp => fp.File)
+                .ToListAsync();
+
+            return files;
+        }
+
+        public async Task GiveUsersFilePermissionAsync(GiveUsersFilePermissionDTO request)
+        {
+            var userExists = await context.Users.AnyAsync(u => u.Id == request.UserId);
+            if (!userExists)
+            {
+                throw new KeyNotFoundException("User not found.");
+            }
+
+            var fileExists = await context.Files.AnyAsync(f => f.Id == request.FileId);
+            if (!fileExists)
+            {
+                throw new KeyNotFoundException("File not found.");
+            }
+
+            var filePermission = await context.FilePermissions.FirstOrDefaultAsync(
+                fp => fp.FileId == request.FileId 
+                && fp.UserId == request.UserId 
+                && (fp.AccessLevel == (short)FilePermissionRole.Owner || fp.AccessLevel == (short)FilePermissionRole.Admin)
+            );
+            if (filePermission == null)
+            {
+                throw new UnauthorizedAccessException("You do not have permission to give access to this file.");
+            }
+
+            foreach (var userId in request.UserIds)
+            {
+                var userPermission = await context.FilePermissions.FirstOrDefaultAsync(
+                    fp => fp.FileId == request.FileId && fp.UserId == userId
+                );
+                if (userPermission != null)
+                {
+                    userPermission.AccessLevel = (short)request.Role;
+                    userPermission.GrantedAt = DateTimeOffset.UtcNow;
+                    context.FilePermissions.Update(userPermission);
+                }
+                else
+                {
+                    var newPermission = new FilePermission
+                    {
+                        FileId = request.FileId,
+                        UserId = userId,
+                        AccessLevel = (short)request.Role,
+                        GrantedAt = DateTimeOffset.UtcNow
+                    };
+                    await context.FilePermissions.AddAsync(newPermission);
+                }
+            }
+            await context.SaveChangesAsync();
+        }
+
+        public async Task GiveGroupsFileAccessAsync(GiveGroupsFilePermissionDTO request)
+        {
+            var userExists = await context.Users.AnyAsync(u => u.Id == request.UserId);
+            if (!userExists)
+            {
+                throw new KeyNotFoundException("User not found.");
+            }
+
+            var fileExists = await context.Files.AnyAsync(f => f.Id == request.FileId);
+            if (!fileExists)
+            {
+                throw new KeyNotFoundException("File not found.");
+            }
+
+            var filePermission = await context.FilePermissions.FirstOrDefaultAsync(
+                fp => fp.FileId == request.FileId 
+                && fp.UserId == request.UserId 
+                && (fp.AccessLevel == (short)FilePermissionRole.Owner || fp.AccessLevel == (short)FilePermissionRole.Admin)
+            );
+
+            if (filePermission == null)
+            {
+                throw new UnauthorizedAccessException("You do not have permission to give access to this file.");
+            }
+
+            foreach (var groupId in request.GroupIds)
+            {
+                var groupPermission = await context.GroupFilePermissions.FirstOrDefaultAsync(
+                    fp => fp.FileId == request.FileId && fp.GroupId == groupId
+                );
+                if (groupPermission != null)
+                {
+                    groupPermission.AccessLevel = (short)FilePermissionRole.User;
+                    groupPermission.GrantedAt = DateTimeOffset.UtcNow;
+                    context.GroupFilePermissions.Update(groupPermission);
+                }
+                else
+                {
+                    var newPermission = new GroupFilePermission
+                    {
+                        FileId = request.FileId,
+                        GroupId = groupId,
+                        AccessLevel = (short)FilePermissionRole.User,
+                        GrantedAt = DateTimeOffset.UtcNow
+                    };
+                    await context.GroupFilePermissions.AddAsync(newPermission);
+                }
+            }
+            await context.SaveChangesAsync();
+        }
+
+        public async Task UploadFileAsync(FileUploadDTO request)
+        {
+            var userExists = await context.Users.AnyAsync(u => u.Id == request.OwnerId);
+            if (!userExists)
+            {
+                throw new KeyNotFoundException("User not found.");
+            }
+
+            var file = new Models.File
+            {
+                Id = request.FileId,
+                OwnerId = request.OwnerId,
+                Name = request.FileName,
+                StoragePath = request.StoragePath,
+                MimeType = request.MimeType,
+                SizeBytes = request.SizeBytes,
+                ChecksumSha256 = request.ChecksumSha256,
+                Visibility = request.Visibility,
+                UploadedAt = DateTimeOffset.UtcNow,
+                UpdatedAt = DateTimeOffset.UtcNow
+            };
+            await context.Files.AddAsync(file);
+
+            var ownerPermission = new FilePermission
+            {
+                FileId = request.FileId,
+                UserId = request.OwnerId,
+                AccessLevel = (short)FilePermissionRole.Owner,
+                GrantedAt = DateTimeOffset.UtcNow
+            };
+
+            await context.FilePermissions.AddAsync(ownerPermission);
+            await context.SaveChangesAsync();
+        }
+    }
+}

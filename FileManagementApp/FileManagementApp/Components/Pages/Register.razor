@@ -1,0 +1,111 @@
+﻿@page "/register"
+@using System.Text.Json
+@rendermode InteractiveServer
+@inject HttpClient Http
+@inject NavigationManager Navigation
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-5">
+            <div class="card p-4 shadow-sm">
+                <h3 class="card-title mb-4 text-center">Create Account</h3>
+
+                <EditForm Model="@model" OnValidSubmit="HandleRegistration" FormName="registerForm">
+                    <DataAnnotationsValidator />
+
+                    @if (!string.IsNullOrEmpty(errorMessage))
+                    {
+                        <div class="alert alert-danger py-2">@errorMessage</div>
+                    }
+
+                    <div class="mb-3">
+                        <label class="form-label">First Name</label>
+                        <InputText class="form-control" @bind-Value="model.FirstName" />
+                        <ValidationMessage For="@(() => model.FirstName)" class="text-danger small" />
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Last Name <span class="text-muted">(optional)</span></label>
+                        <InputText class="form-control" @bind-Value="model.LastName" />
+                        <ValidationMessage For="@(() => model.LastName)" class="text-danger small" />
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <InputText class="form-control" @bind-Value="model.Email" />
+                        <ValidationMessage For="@(() => model.Email)" class="text-danger small" />
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Password</label>
+                        <InputText type="password" class="form-control" @bind-Value="model.Password" />
+                        <ValidationMessage For="@(() => model.Password)" class="text-danger small" />
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="form-label">Confirm Password</label>
+                        <InputText type="password" class="form-control" @bind-Value="model.ConfirmPassword" />
+                        <ValidationMessage For="@(() => model.ConfirmPassword)" class="text-danger small" />
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100" disabled="@isSubmitting">
+                        @(isSubmitting ? "Registering..." : "Register")
+                    </button>
+                </EditForm>
+            </div>
+        </div>
+    </div>
+</div>
+
+@code {
+    private RegisterRequestDTO model = new();
+    private string? errorMessage;
+    private bool isSubmitting = false;
+
+    private async Task HandleRegistration()
+    {
+        errorMessage = null;
+        isSubmitting = true;
+
+        try
+        {
+            var response = await Http.PostAsJsonAsync("api/auth/register", model);
+
+            if (response.IsSuccessStatusCode)
+            {
+                Navigation.NavigateTo("/login");
+            }
+            else
+            {
+                var rawResponse = await response.Content.ReadAsStringAsync();
+
+                try
+                {
+                    using var doc = JsonDocument.Parse(rawResponse);
+                    if (doc.RootElement.TryGetProperty("message", out var messageProp))
+                    {
+                        errorMessage = messageProp.GetString();
+                    }
+                    else
+                    {
+                        errorMessage = rawResponse;
+                    }
+                }
+                catch
+                {
+                    errorMessage = string.IsNullOrWhiteSpace(rawResponse)
+                        ? "Registration failed."
+                        : rawResponse;
+                }
+            }
+        }
+        catch (Exception ex)
+        {
+            errorMessage = $"An error occurred: {ex.Message}";
+        }
+        finally
+        {
+            isSubmitting = false;
+        }
+    }
+}

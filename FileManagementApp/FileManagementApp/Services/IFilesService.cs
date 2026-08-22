@@ -1,0 +1,13 @@
+﻿using FileManagementApp.Models;
+using FileManagementApp.Util;
+
+namespace FileManagementApp.Services
+{
+    public interface IFilesService
+    {
+        Task<List<Models.File>> GetMyFilesAsync(Guid userId);
+        Task GiveUsersFilePermissionAsync(GiveUsersFilePermissionDTO request);
+        Task GiveGroupsFileAccessAsync(GiveGroupsFilePermissionDTO request);
+        Task UploadFileAsync(FileUploadDTO request);
+    }
+}

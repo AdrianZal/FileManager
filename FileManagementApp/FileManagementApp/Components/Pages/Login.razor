@@ -1,0 +1,59 @@
+﻿@page "/login"
+@using Microsoft.AspNetCore.WebUtilities
+@inject NavigationManager Navigation
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-5">
+            <div class="card p-4 shadow-sm">
+                <h3 class="card-title mb-4 text-center">Login</h3>
+
+                @if (showError)
+                {
+                    <div class="alert alert-danger py-2">Invalid login credentials.</div>
+                }
+
+                <form action="/api/auth/login" method="post" data-enhance="false">
+                    
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="email" name="Email" class="form-control" required />
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Password</label>
+                        <input type="password" name="Password" class="form-control" required />
+                    </div>
+
+                    <div class="mb-3 form-check">
+                        <input type="checkbox" name="RememberMe" value="true" class="form-check-input" id="rememberMeCheck" />
+                        <label class="form-check-label" for="rememberMeCheck">Remember me</label>
+                        <input type="hidden" name="RememberMe" value="false" />
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100">
+                        Sign In
+                    </button>
+
+                    <div class="mt-3 text-center">
+                        <span class="text-muted">Don't have an account?</span>
+                        <a href="/register" class="ms-1">Register</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@code {
+    private bool showError = false;
+
+    protected override void OnInitialized()
+    {
+        var uri = Navigation.ToAbsoluteUri(Navigation.Uri);
+        if (QueryHelpers.ParseQuery(uri.Query).TryGetValue("error", out var errorValue))
+        {
+            showError = errorValue == "true";
+        }
+    }
+}

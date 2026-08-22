@@ -1,0 +1,124 @@
+﻿@page "/files/upload"
+@rendermode InteractiveServer
+@attribute [Microsoft.AspNetCore.Authorization.Authorize]
+@using System.Security.Claims
+@using FileManagementApp.Services
+@using FileManagementApp.Util
+@using Microsoft.AspNetCore.Components.Authorization
+@inject IWebHostEnvironment Environment
+@inject AuthenticationStateProvider AuthStateProvider
+@inject FileManagementApp.Services.IFilesService FilesService
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card p-4 shadow-sm">
+                <h3 class="card-title mb-4 text-center">Upload File</h3>
+
+                @if (!string.IsNullOrEmpty(successMessage))
+                {
+                    <div class="alert alert-success" role="alert">
+                        @successMessage
+                    </div>
+                }
+
+                @if (!string.IsNullOrEmpty(errorMessage))
+                {
+                    <div class="alert alert-danger" role="alert">
+                        @errorMessage
+                    </div>
+                }
+
+                <InputFile OnChange="HandleFileSelected" class="form-control mb-3" />
+
+                <button @onclick="UploadFileAsync" class="btn btn-primary w-100" disabled="@(selectedFile == null || isUploading)">
+                    @(isUploading ? "Uploading..." : "Upload")
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+@code {
+    private IBrowserFile? selectedFile;
+    private string? successMessage;
+    private string? errorMessage;
+    private bool isUploading = false;
+    private const long MaxFileSize = 1024 * 1024 * 50; // Limit to 50MB (adjust as needed)
+
+    private void HandleFileSelected(InputFileChangeEventArgs e)
+    {
+        selectedFile = e.File;
+        successMessage = null;
+        errorMessage = null;
+    }
+
+    private async Task UploadFileAsync()
+    {
+        if (selectedFile == null) return;
+
+        isUploading = true;
+        successMessage = null;
+        errorMessage = null;
+
+        try
+        {
+            var authState = await AuthStateProvider.GetAuthenticationStateAsync();
+            var userIdClaim = authState.User.FindFirst(ClaimTypes.NameIdentifier)?.Value;
+
+            if (string.IsNullOrEmpty(userIdClaim) || !Guid.TryParse(userIdClaim, out var userId))
+            {
+                errorMessage = "Authorization error: No valid user ID in claims.";
+                return;
+            }
+
+            var uploadsFolder = Path.Combine(Environment.WebRootPath, "UserFiles");
+            if (!Directory.Exists(uploadsFolder))
+            {
+                Directory.CreateDirectory(uploadsFolder);
+            }
+
+			var fileId = Guid.NewGuid();
+            var fileName = selectedFile.Name;
+            var filePath = Path.Combine(uploadsFolder, new Guid().ToString() + fileName);
+
+            {
+                await using var fs = new FileStream(filePath, FileMode.Create);
+                await selectedFile.OpenReadStream(MaxFileSize).CopyToAsync(fs);
+            }
+
+            string checksum;
+            using (var sha256 = System.Security.Cryptography.SHA256.Create())
+            {
+                await using var fileStream = File.OpenRead(filePath);
+                var hashBytes = await sha256.ComputeHashAsync(fileStream);
+                checksum = BitConverter.ToString(hashBytes).Replace("-", "").ToLowerInvariant();
+            }
+
+            FileUploadDTO fileUploadDTO = new FileUploadDTO
+            {
+                FileId = fileId,
+                OwnerId = userId,
+                FileName = fileName,
+                StoragePath = filePath,
+                MimeType = selectedFile.ContentType.ToString(),
+                SizeBytes = selectedFile.Size,
+                ChecksumSha256 = checksum,
+                Visibility = (short)FileVisibility.OwnerOnly
+            };
+
+			await FilesService.UploadFileAsync(fileUploadDTO);
+
+            successMessage = $"File '{selectedFile.Name}' uploaded successfully!";
+            selectedFile = null;
+        }
+        catch (Exception ex)
+        {
+            errorMessage = $"Upload failed: {ex.Message}";
+        }
+        finally
+        {
+            isUploading = false;
+        }
+    }
+}

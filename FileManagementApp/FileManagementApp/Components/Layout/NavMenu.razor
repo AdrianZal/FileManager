@@ -1,0 +1,49 @@
+﻿<div class="top-row ps-3 navbar navbar-dark">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="">FileManagementApp</a>
+    </div>
+</div>
+
+<input type="checkbox" title="Navigation menu" class="navbar-toggler" />
+
+<div class="nav-scrollable" onclick="document.querySelector('.navbar-toggler').click()">
+    <nav class="nav flex-column">
+
+        <div class="nav-item px-3">
+            <NavLink class="nav-link" href="/dashboard">
+                <span class="bi bi-house-door-fill-nav-menu" aria-hidden="true"></span> Dashboard
+            </NavLink>
+        </div>
+
+        <div class="nav-item px-3">
+            <NavLink class="nav-link" href="files">
+                <span class="bi bi-folder-fill-nav-menu" aria-hidden="true"></span> Files
+            </NavLink>
+        </div>
+        <div class="nav-item ps-5 pe-3">
+            <NavLink class="nav-link" href="files/upload">
+                <span class="bi bi-file-earmark-plus-fill-nav-menu" aria-hidden="true"></span> Upload
+            </NavLink>
+        </div>
+
+        <div class="nav-item px-3">
+            <NavLink class="nav-link" href="groups">
+                <span class="bi bi-people-fill-nav-menu" aria-hidden="true"></span> Groups
+            </NavLink>
+        </div>
+        <div class="nav-item ps-5 pe-3">
+            <NavLink class="nav-link" href="groups/create">
+                <span class="bi bi-plus-square-fill-nav-menu" aria-hidden="true"></span> Create
+            </NavLink>
+        </div>
+
+        <div class="nav-item px-3">
+            <form action="/api/auth/logout" method="post" data-enhance="false">
+                <button type="submit" class="nav-link btn btn-link border-0 text-start w-100">
+                    <span class="bi bi-box-arrow-right-nav-menu" aria-hidden="true"></span> Logout
+                </button>
+            </form>
+        </div>
+    </nav>
+</div>
+
