@@ -9,5 +9,6 @@ namespace FileManagementApp.Services
         Task GiveUsersFilePermissionAsync(GiveUsersFilePermissionDTO request);
         Task GiveGroupsFileAccessAsync(GiveGroupsFilePermissionDTO request);
         Task UploadFileAsync(FileUploadDTO request);
+        Task<(Stream FileStream, string MimeType, string FileName)> GetFileStreamAsync(Guid fileId, Guid userId);
     }
 }

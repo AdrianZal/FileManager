@@ -1,145 +1,141 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\",
+  "WorkspaceRootPath": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\components\\pages\\files.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\components\\pages\\files.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\components\\pages\\files.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\services\\filesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\services\\filesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\controllers\\filescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\controllers\\filescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\components\\pages\\filesupload.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\components\\pages\\filesupload.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\components\\pages\\filesupload.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0B2E3123-652B-46DF-8B96-D8B62427647A}|FileManagementApp.Client\\FileManagementApp.Client.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp.client\\filemanagementapp.client.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{0B2E3123-652B-46DF-8B96-D8B62427647A}|FileManagementApp.Client\\FileManagementApp.Client.csproj|solutionrelative:filemanagementapp.client\\filemanagementapp.client.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\services\\ifilesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\services\\ifilesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\models\\file.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\models\\file.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\models\\dtos\\fileuploaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\models\\dtos\\fileuploaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\models\\dtos\\fileuploaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\components\\pages\\groupscreate.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\services\\filesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\services\\filesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\services\\ifilesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\services\\ifilesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\components\\layout\\navmenu.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\components\\layout\\navmenu.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B2E3123-652B-46DF-8B96-D8B62427647A}|FileManagementApp.Client\\FileManagementApp.Client.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp.client\\filemanagementapp.client.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0B2E3123-652B-46DF-8B96-D8B62427647A}|FileManagementApp.Client\\FileManagementApp.Client.csproj|solutionrelative:filemanagementapp.client\\filemanagementapp.client.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\models\\file.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\models\\file.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\components\\pages\\groupscreate.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\components\\pages\\groupscreate.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\components\\pages\\groups.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\components\\pages\\groups.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\services\\groupsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\services\\groupsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\services\\groupsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\models\\filepermission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\models\\filepermission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\models\\filepermission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\util\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\util\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\models\\dtos\\givegroupsfilepermissiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\models\\dtos\\givegroupsfilepermissiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\models\\dtos\\givegroupsfilepermissiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\components\\pages\\dashboard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\components\\pages\\dashboard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\components\\pages\\dashboard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\models\\dtos\\giveusersfilepermissiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\models\\dtos\\giveusersfilepermissiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\models\\dtos\\giveusersfilepermissiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\controllers\\groupscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\controllers\\groupscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\controllers\\groupscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\services\\igroupsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\services\\igroupsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\services\\igroupsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\models\\groupfilepermission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\models\\groupfilepermission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\models\\groupfilepermission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\components\\pages\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\components\\pages\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\components\\pages\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\components\\pages\\register.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\components\\pages\\register.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\components\\pages\\register.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\models\\groupmember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\models\\groupmember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\models\\groupmember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0B2E3123-652B-46DF-8B96-D8B62427647A}|FileManagementApp.Client\\FileManagementApp.Client.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0B2E3123-652B-46DF-8B96-D8B62427647A}|FileManagementApp.Client\\FileManagementApp.Client.csproj|solutionrelative:filemanagementapp.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\models\\dtos\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\models\\dtos\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\models\\dtos\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\models\\dtos\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\models\\dtos\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\models\\dtos\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\services\\serverauthenticationstateprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\services\\serverauthenticationstateprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\services\\serverauthenticationstateprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanagementapp\\filemanagementapp\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|c:\\users\\adrian\\desktop\\filemanager\\filemanagementapp\\filemanagementapp\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A28E9BCE-C5D2-4172-B5A1-073B63552D66}|FileManagementApp\\FileManagementApp.csproj|solutionrelative:filemanagementapp\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -150,7 +146,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 11,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -158,50 +154,99 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "FilePermission.cs",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Models\\FilePermission.cs",
-              "RelativeDocumentMoniker": "FileManagementApp\\Models\\FilePermission.cs",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Models\\FilePermission.cs",
-              "RelativeToolTip": "FileManagementApp\\Models\\FilePermission.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Program.cs",
+              "RelativeDocumentMoniker": "FileManagementApp\\Program.cs",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Program.cs",
+              "RelativeToolTip": "FileManagementApp\\Program.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAgwDUAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-22T02:14:09.709Z",
+              "WhenOpened": "2026-08-22T16:47:50.518Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "File.cs",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Models\\File.cs",
-              "RelativeDocumentMoniker": "FileManagementApp\\Models\\File.cs",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Models\\File.cs",
-              "RelativeToolTip": "FileManagementApp\\Models\\File.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAnAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "Files.razor",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Components\\Pages\\Files.razor",
+              "RelativeDocumentMoniker": "FileManagementApp\\Components\\Pages\\Files.razor",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Components\\Pages\\Files.razor*",
+              "RelativeToolTip": "FileManagementApp\\Components\\Pages\\Files.razor*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-22T16:46:34.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FilesController.cs",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Controllers\\FilesController.cs",
+              "RelativeDocumentMoniker": "FileManagementApp\\Controllers\\FilesController.cs",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Controllers\\FilesController.cs",
+              "RelativeToolTip": "FileManagementApp\\Controllers\\FilesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-22T00:32:03.109Z",
+              "WhenOpened": "2026-08-22T16:33:19.083Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
+              "Title": "NavMenu.razor.css",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Components\\Layout\\NavMenu.razor.css",
+              "RelativeDocumentMoniker": "FileManagementApp\\Components\\Layout\\NavMenu.razor.css",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Components\\Layout\\NavMenu.razor.css",
+              "RelativeToolTip": "FileManagementApp\\Components\\Layout\\NavMenu.razor.css",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAAHUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-08-22T02:46:44.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FilePermission.cs",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Models\\FilePermission.cs",
+              "RelativeDocumentMoniker": "FileManagementApp\\Models\\FilePermission.cs",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Models\\FilePermission.cs",
+              "RelativeToolTip": "FileManagementApp\\Models\\FilePermission.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T02:14:09.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "File.cs",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Models\\File.cs",
+              "RelativeDocumentMoniker": "FileManagementApp\\Models\\File.cs",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Models\\File.cs",
+              "RelativeToolTip": "FileManagementApp\\Models\\File.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T00:32:03.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "FileUploadDTO.cs",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Models\\DTOs\\FileUploadDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Models\\DTOs\\FileUploadDTO.cs",
               "RelativeDocumentMoniker": "FileManagementApp\\Models\\DTOs\\FileUploadDTO.cs",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Models\\DTOs\\FileUploadDTO.cs",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Models\\DTOs\\FileUploadDTO.cs",
               "RelativeToolTip": "FileManagementApp\\Models\\DTOs\\FileUploadDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-08-22T00:25:53.254Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "FilesUpload.razor",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Components\\Pages\\FilesUpload.razor",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Components\\Pages\\FilesUpload.razor",
               "RelativeDocumentMoniker": "FileManagementApp\\Components\\Pages\\FilesUpload.razor",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Components\\Pages\\FilesUpload.razor",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Components\\Pages\\FilesUpload.razor",
               "RelativeToolTip": "FileManagementApp\\Components\\Pages\\FilesUpload.razor",
               "ViewState": "AgIAADwAAAAAAAAAAAAAAFIAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -210,140 +255,86 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "FilesService.cs",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Services\\FilesService.cs",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Services\\FilesService.cs",
               "RelativeDocumentMoniker": "FileManagementApp\\Services\\FilesService.cs",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Services\\FilesService.cs",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Services\\FilesService.cs",
               "RelativeToolTip": "FileManagementApp\\Services\\FilesService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAUwKoAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-08-21T22:17:19.084Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "IFilesService.cs",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Services\\IFilesService.cs",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Services\\IFilesService.cs",
               "RelativeDocumentMoniker": "FileManagementApp\\Services\\IFilesService.cs",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Services\\IFilesService.cs",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Services\\IFilesService.cs",
               "RelativeToolTip": "FileManagementApp\\Services\\IFilesService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-08-21T22:16:51.624Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Enums.cs",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Util\\Enums.cs",
-              "RelativeDocumentMoniker": "FileManagementApp\\Util\\Enums.cs",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Util\\Enums.cs",
-              "RelativeToolTip": "FileManagementApp\\Util\\Enums.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-21T22:34:28.518Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Groups.razor",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Components\\Pages\\Groups.razor",
-              "RelativeDocumentMoniker": "FileManagementApp\\Components\\Pages\\Groups.razor",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Components\\Pages\\Groups.razor",
-              "RelativeToolTip": "FileManagementApp\\Components\\Pages\\Groups.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA5AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-08-21T19:53:46.18Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Program.cs",
-              "RelativeDocumentMoniker": "FileManagementApp\\Program.cs",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Program.cs",
-              "RelativeToolTip": "FileManagementApp\\Program.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAUwDIAAABGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-19T23:22:12.038Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Files.razor",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Components\\Pages\\Files.razor",
-              "RelativeDocumentMoniker": "FileManagementApp\\Components\\Pages\\Files.razor",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Components\\Pages\\Files.razor",
-              "RelativeToolTip": "FileManagementApp\\Components\\Pages\\Files.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-08-21T22:15:40.518Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "NavMenu.razor",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Components\\Layout\\NavMenu.razor",
-              "RelativeDocumentMoniker": "FileManagementApp\\Components\\Layout\\NavMenu.razor",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Components\\Layout\\NavMenu.razor*",
-              "RelativeToolTip": "FileManagementApp\\Components\\Layout\\NavMenu.razor*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-08-20T00:01:30.779Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "FileManagementApp.Client",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp.Client\\FileManagementApp.Client.csproj",
-              "RelativeDocumentMoniker": "FileManagementApp.Client\\FileManagementApp.Client.csproj",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp.Client\\FileManagementApp.Client.csproj",
-              "RelativeToolTip": "FileManagementApp.Client\\FileManagementApp.Client.csproj",
+              "DocumentIndex": 6,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "FileManagementApp\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "FileManagementApp\\Controllers\\AuthController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-08-22T02:31:25.897Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "GroupsService.cs",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Services\\GroupsService.cs",
-              "RelativeDocumentMoniker": "FileManagementApp\\Services\\GroupsService.cs",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Services\\GroupsService.cs",
-              "RelativeToolTip": "FileManagementApp\\Services\\GroupsService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-22T02:18:27.385Z",
+              "WhenOpened": "2026-08-22T16:33:22.036Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "GroupsCreate.razor",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Components\\Pages\\GroupsCreate.razor",
-              "RelativeDocumentMoniker": "FileManagementApp\\Components\\Pages\\GroupsCreate.razor",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Components\\Pages\\GroupsCreate.razor",
-              "RelativeToolTip": "FileManagementApp\\Components\\Pages\\GroupsCreate.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-08-21T18:58:28.878Z",
-              "EditorCaption": ""
+              "Title": "FileManagementApp.Client.csproj",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp.Client\\FileManagementApp.Client.csproj",
+              "RelativeDocumentMoniker": "FileManagementApp.Client\\FileManagementApp.Client.csproj",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp.Client\\FileManagementApp.Client.csproj",
+              "RelativeToolTip": "FileManagementApp.Client\\FileManagementApp.Client.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-22T02:31:25.897Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 12,
+              "Title": "GroupsService.cs",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Services\\GroupsService.cs",
+              "RelativeDocumentMoniker": "FileManagementApp\\Services\\GroupsService.cs",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Services\\GroupsService.cs",
+              "RelativeToolTip": "FileManagementApp\\Services\\GroupsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T02:18:27.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GroupsCreate.razor",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Components\\Pages\\GroupsCreate.razor",
+              "RelativeDocumentMoniker": "FileManagementApp\\Components\\Pages\\GroupsCreate.razor",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Components\\Pages\\GroupsCreate.razor",
+              "RelativeToolTip": "FileManagementApp\\Components\\Pages\\GroupsCreate.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-21T18:58:28.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
               "Title": "MainLayout.razor",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Components\\Layout\\MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Components\\Layout\\MainLayout.razor",
               "RelativeDocumentMoniker": "FileManagementApp\\Components\\Layout\\MainLayout.razor",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Components\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Components\\Layout\\MainLayout.razor",
               "RelativeToolTip": "FileManagementApp\\Components\\Layout\\MainLayout.razor",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -353,9 +344,9 @@
               "$type": "Document",
               "DocumentIndex": 16,
               "Title": "Dashboard.razor",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Components\\Pages\\Dashboard.razor",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Components\\Pages\\Dashboard.razor",
               "RelativeDocumentMoniker": "FileManagementApp\\Components\\Pages\\Dashboard.razor",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Components\\Pages\\Dashboard.razor",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Components\\Pages\\Dashboard.razor",
               "RelativeToolTip": "FileManagementApp\\Components\\Pages\\Dashboard.razor",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -365,9 +356,9 @@
               "$type": "Document",
               "DocumentIndex": 15,
               "Title": "GiveGroupsFilePermissionDTO.cs",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Models\\DTOs\\GiveGroupsFilePermissionDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Models\\DTOs\\GiveGroupsFilePermissionDTO.cs",
               "RelativeDocumentMoniker": "FileManagementApp\\Models\\DTOs\\GiveGroupsFilePermissionDTO.cs",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Models\\DTOs\\GiveGroupsFilePermissionDTO.cs",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Models\\DTOs\\GiveGroupsFilePermissionDTO.cs",
               "RelativeToolTip": "FileManagementApp\\Models\\DTOs\\GiveGroupsFilePermissionDTO.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -377,9 +368,9 @@
               "$type": "Document",
               "DocumentIndex": 21,
               "Title": "Login.razor",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Components\\Pages\\Login.razor",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Components\\Pages\\Login.razor",
               "RelativeDocumentMoniker": "FileManagementApp\\Components\\Pages\\Login.razor",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Components\\Pages\\Login.razor",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Components\\Pages\\Login.razor",
               "RelativeToolTip": "FileManagementApp\\Components\\Pages\\Login.razor",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -389,9 +380,9 @@
               "$type": "Document",
               "DocumentIndex": 18,
               "Title": "GroupsController.cs",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Controllers\\GroupsController.cs",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Controllers\\GroupsController.cs",
               "RelativeDocumentMoniker": "FileManagementApp\\Controllers\\GroupsController.cs",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Controllers\\GroupsController.cs",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Controllers\\GroupsController.cs",
               "RelativeToolTip": "FileManagementApp\\Controllers\\GroupsController.cs",
               "ViewState": "AgIAABAAAAAAAAAAAAAUwDsAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -401,9 +392,9 @@
               "$type": "Document",
               "DocumentIndex": 17,
               "Title": "GiveUsersFilePermissionDTO.cs",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Models\\DTOs\\GiveUsersFilePermissionDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Models\\DTOs\\GiveUsersFilePermissionDTO.cs",
               "RelativeDocumentMoniker": "FileManagementApp\\Models\\DTOs\\GiveUsersFilePermissionDTO.cs",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Models\\DTOs\\GiveUsersFilePermissionDTO.cs",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Models\\DTOs\\GiveUsersFilePermissionDTO.cs",
               "RelativeToolTip": "FileManagementApp\\Models\\DTOs\\GiveUsersFilePermissionDTO.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -413,9 +404,9 @@
               "$type": "Document",
               "DocumentIndex": 19,
               "Title": "IGroupsService.cs",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Services\\IGroupsService.cs",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Services\\IGroupsService.cs",
               "RelativeDocumentMoniker": "FileManagementApp\\Services\\IGroupsService.cs",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Services\\IGroupsService.cs",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Services\\IGroupsService.cs",
               "RelativeToolTip": "FileManagementApp\\Services\\IGroupsService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -425,9 +416,9 @@
               "$type": "Document",
               "DocumentIndex": 20,
               "Title": "GroupFilePermission.cs",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Models\\GroupFilePermission.cs",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Models\\GroupFilePermission.cs",
               "RelativeDocumentMoniker": "FileManagementApp\\Models\\GroupFilePermission.cs",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Models\\GroupFilePermission.cs",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Models\\GroupFilePermission.cs",
               "RelativeToolTip": "FileManagementApp\\Models\\GroupFilePermission.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -437,9 +428,9 @@
               "$type": "Document",
               "DocumentIndex": 22,
               "Title": "Register.razor",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Components\\Pages\\Register.razor",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Components\\Pages\\Register.razor",
               "RelativeDocumentMoniker": "FileManagementApp\\Components\\Pages\\Register.razor",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Components\\Pages\\Register.razor",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Components\\Pages\\Register.razor",
               "RelativeToolTip": "FileManagementApp\\Components\\Pages\\Register.razor",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAG4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -447,11 +438,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 24,
               "Title": "LoginRequestDTO.cs",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Models\\DTOs\\LoginRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Models\\DTOs\\LoginRequestDTO.cs",
               "RelativeDocumentMoniker": "FileManagementApp\\Models\\DTOs\\LoginRequestDTO.cs",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Models\\DTOs\\LoginRequestDTO.cs",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Models\\DTOs\\LoginRequestDTO.cs",
               "RelativeToolTip": "FileManagementApp\\Models\\DTOs\\LoginRequestDTO.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -461,9 +452,9 @@
               "$type": "Document",
               "DocumentIndex": 23,
               "Title": "GroupMember.cs",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Models\\GroupMember.cs",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Models\\GroupMember.cs",
               "RelativeDocumentMoniker": "FileManagementApp\\Models\\GroupMember.cs",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Models\\GroupMember.cs",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Models\\GroupMember.cs",
               "RelativeToolTip": "FileManagementApp\\Models\\GroupMember.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -471,11 +462,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 27,
               "Title": "ServerAuthenticationStateProvider.cs",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Services\\ServerAuthenticationStateProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Services\\ServerAuthenticationStateProvider.cs",
               "RelativeDocumentMoniker": "FileManagementApp\\Services\\ServerAuthenticationStateProvider.cs",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Services\\ServerAuthenticationStateProvider.cs",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Services\\ServerAuthenticationStateProvider.cs",
               "RelativeToolTip": "FileManagementApp\\Services\\ServerAuthenticationStateProvider.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -483,23 +474,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp.Client\\Program.cs",
-              "RelativeDocumentMoniker": "FileManagementApp.Client\\Program.cs",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp.Client\\Program.cs",
-              "RelativeToolTip": "FileManagementApp.Client\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-21T18:55:13.779Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 25,
               "Title": "RegisterRequestDTO.cs",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Models\\DTOs\\RegisterRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Models\\DTOs\\RegisterRequestDTO.cs",
               "RelativeDocumentMoniker": "FileManagementApp\\Models\\DTOs\\RegisterRequestDTO.cs",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Models\\DTOs\\RegisterRequestDTO.cs",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Models\\DTOs\\RegisterRequestDTO.cs",
               "RelativeToolTip": "FileManagementApp\\Models\\DTOs\\RegisterRequestDTO.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -507,11 +486,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 26,
               "Title": "App.razor",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Components\\App.razor",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Components\\App.razor",
               "RelativeDocumentMoniker": "FileManagementApp\\Components\\App.razor",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Components\\App.razor",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Components\\App.razor",
               "RelativeToolTip": "FileManagementApp\\Components\\App.razor",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAADWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -519,11 +498,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 28,
               "Title": "User.cs",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Models\\User.cs",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Models\\User.cs",
               "RelativeDocumentMoniker": "FileManagementApp\\Models\\User.cs",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Models\\User.cs",
               "RelativeToolTip": "FileManagementApp\\Models\\User.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -531,11 +510,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 32,
               "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Properties\\launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "FileManagementApp\\Properties\\launchSettings.json",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Properties\\launchSettings.json",
               "RelativeToolTip": "FileManagementApp\\Properties\\launchSettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
@@ -543,11 +522,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 30,
               "Title": "Home.razor",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Components\\Pages\\Home.razor",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Components\\Pages\\Home.razor",
               "RelativeDocumentMoniker": "FileManagementApp\\Components\\Pages\\Home.razor",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Components\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Components\\Pages\\Home.razor",
               "RelativeToolTip": "FileManagementApp\\Components\\Pages\\Home.razor",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -555,11 +534,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 29,
               "Title": "Routes.razor",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Components\\Routes.razor",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Components\\Routes.razor",
               "RelativeDocumentMoniker": "FileManagementApp\\Components\\Routes.razor",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Components\\Routes.razor",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Components\\Routes.razor",
               "RelativeToolTip": "FileManagementApp\\Components\\Routes.razor",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABCAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -567,11 +546,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 31,
               "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\appsettings.json",
               "RelativeDocumentMoniker": "FileManagementApp\\appsettings.json",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\appsettings.json",
               "RelativeToolTip": "FileManagementApp\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABCAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
@@ -579,11 +558,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 33,
               "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Models\\AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Models\\AppDbContext.cs",
               "RelativeDocumentMoniker": "FileManagementApp\\Models\\AppDbContext.cs",
-              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManagementApp\\FileManagementApp\\Models\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\FileManager\\FileManagementApp\\FileManagementApp\\Models\\AppDbContext.cs",
               "RelativeToolTip": "FileManagementApp\\Models\\AppDbContext.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAB8AAABTAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

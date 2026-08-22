@@ -159,5 +159,40 @@ namespace FileManagementApp.Services
             await context.FilePermissions.AddAsync(ownerPermission);
             await context.SaveChangesAsync();
         }
+
+        public async Task<(Stream FileStream, string MimeType, string FileName)> GetFileStreamAsync(Guid fileId, Guid userId)
+        {
+            var hasUserAccess = await context.FilePermissions
+                .AnyAsync(fp => fp.FileId == fileId && fp.UserId == userId);
+
+            var hasGroupAccess = await context.GroupFilePermissions
+                .Where(gfp => gfp.FileId == fileId)
+                .Join(context.GroupMembers,
+                      gfp => gfp.GroupId,
+                      gm => gm.GroupId,
+                      (gfp, gm) => gm.UserId)
+                .AnyAsync(memberUserId => memberUserId == userId);
+
+            if (!hasUserAccess && !hasGroupAccess)
+            {
+                throw new UnauthorizedAccessException("You do not have permission to access this file.");
+            }
+
+            var file = await context.Files.FindAsync(fileId);
+            if (file == null)
+            {
+                throw new KeyNotFoundException("File not found.");
+            }
+
+            if (string.IsNullOrEmpty(file.StoragePath) || !System.IO.File.Exists(file.StoragePath))
+            {
+                throw new FileNotFoundException("Physical file not found on the server.");
+            }
+
+            var stream = new FileStream(file.StoragePath, FileMode.Open, FileAccess.Read, FileShare.Read);
+            var mimeType = !string.IsNullOrEmpty(file.MimeType) ? file.MimeType : "application/octet-stream";
+
+            return (stream, mimeType, file.Name);
+        }
     }
 }
