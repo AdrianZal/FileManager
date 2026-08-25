@@ -2,9 +2,13 @@
 @rendermode InteractiveServer
 @attribute [Microsoft.AspNetCore.Authorization.Authorize]
 @using System.Security.Claims
+@using FileManagementApp.Models
 @using FileManagementApp.Services
+@using FileManagementApp.Util
 @using Microsoft.AspNetCore.Components.Authorization
 @inject IFilesService FilesService
+@inject IUsersService UsersService
+@inject IGroupsService GroupsService
 @inject AuthenticationStateProvider AuthStateProvider
 
 <div class="container mt-4">
@@ -14,6 +18,14 @@
             <i class="bi bi-file-earmark-plus"></i> Upload File
         </a>
     </div>
+
+    @if (!string.IsNullOrEmpty(successMessage))
+    {
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+            @successMessage
+            <button type="button" class="btn-close" @onclick="() => successMessage = null"></button>
+        </div>
+    }
 
     @if (files != null && files.Count > 0)
     {
@@ -72,9 +84,14 @@
                         </div>
                         <div class="card-footer bg-transparent border-top-0 d-flex justify-content-between align-items-center">
                             <span class="text-muted small">Updated: @file.UpdatedAt.ToString("g")</span>
-                            <a href="/api/files/download/@file.Id" class="btn btn-outline-secondary btn-sm" target="_top">
-                                <i class="bi bi-download"></i> Download
-                            </a>
+                            <div class="btn-group">
+                                <button class="btn btn-outline-primary btn-sm" @onclick="() => OpenShareModal(file)">
+                                    <i class="bi bi-share"></i> Share
+                                </button>
+                                <a href="/api/files/download/@file.Id" class="btn btn-outline-secondary btn-sm" target="_top">
+                                    <i class="bi bi-download"></i> Download
+                                </a>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -83,10 +100,98 @@
     }
 </div>
 
+@if (selectedFileForSharing != null)
+{
+    <div class="modal fade show d-block" tabindex="-1" style="background-color: rgba(0,0,0,0.5);" role="dialog">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content shadow">
+                <div class="modal-header">
+                    <h5 class="modal-title">Share "@selectedFileForSharing.Name"</h5>
+                    <button type="button" class="btn-close" @onclick="CloseShareModal"></button>
+                </div>
+                <div class="modal-body">
+                    @if (!string.IsNullOrEmpty(modalError))
+                    {
+                        <div class="alert alert-danger py-2 mb-3">@modalError</div>
+                    }
+
+                    <div class="mb-3">
+                        <label class="form-label fw-bold">Target Type</label>
+                        <select class="form-select" @bind="targetType">
+                            <option value="User">User</option>
+                            <option value="Group">Group</option>
+                        </select>
+                    </div>
+
+                    @if (targetType == "User")
+                    {
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">User Email</label>
+                            <input type="email"
+                                   class="form-control"
+                                   placeholder="user@example.com"
+                                   @bind="userEmailInput" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Role</label>
+                            <select class="form-select" @bind="selectedRole">
+                                <option value="@FilePermissionRole.User">User</option>
+                                <option value="@FilePermissionRole.Admin">Admin</option>
+                            </select>
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Select Group</label>
+                            @if (userGroups == null || userGroups.Count == 0)
+                            {
+                                <div class="alert alert-warning py-2 mb-0">
+                                    You do not belong to any groups. <a href="/groups/create" class="alert-link">Create one</a> first.
+                                </div>
+                            }
+                            else
+                            {
+                                <select class="form-select" @bind="selectedGroupId">
+                                    <option value="">-- Choose a group --</option>
+                                    @foreach (var grp in userGroups)
+                                    {
+                                        <option value="@grp.Id">@grp.Name (created: @grp.CreatedAt.ToString("g"))</option>
+                                    }
+                                </select>
+                            }
+                        </div>
+                    }
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" @onclick="CloseShareModal">Cancel</button>
+                    <button type="button"
+                            class="btn btn-primary"
+                            @onclick="GrantPermissionAsync"
+                            disabled="@(isSubmitting || (targetType == "Group" && (userGroups == null || userGroups.Count == 0)))">
+                        @(isSubmitting ? "Granting..." : "Grant Access")
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+}
+
 @code {
     private List<FileManagementApp.Models.File>? files;
+    private List<Group>? userGroups;
     private string? errorMessage;
+    private string? successMessage;
     private string searchQuery = string.Empty;
+
+    private FileManagementApp.Models.File? selectedFileForSharing;
+    private string targetType = "User";
+    private string userEmailInput = string.Empty;
+    private Guid? selectedGroupId;
+    private FilePermissionRole selectedRole = FilePermissionRole.User;
+    private string? modalError;
+    private bool isSubmitting;
 
     private List<FileManagementApp.Models.File> FilteredFiles =>
         string.IsNullOrWhiteSpace(searchQuery)
@@ -94,6 +199,11 @@
             : files?.Where(f => f.Name.Contains(searchQuery, StringComparison.OrdinalIgnoreCase)).ToList() ?? new();
 
     protected override async Task OnInitializedAsync()
+    {
+        await LoadDataAsync();
+    }
+
+    private async Task LoadDataAsync()
     {
         try
         {
@@ -107,10 +217,108 @@
             }
 
             files = await FilesService.GetMyFilesAsync(userId);
+            userGroups = await GroupsService.GetMyGroupsAsync(userId);
         }
         catch (Exception ex)
         {
-            errorMessage = $"Error fetching files: {ex.Message}";
+            errorMessage = $"Error fetching data: {ex.Message}";
+        }
+    }
+
+    private void OpenShareModal(FileManagementApp.Models.File file)
+    {
+        selectedFileForSharing = file;
+        targetType = "User";
+        userEmailInput = string.Empty;
+        selectedGroupId = null;
+        selectedRole = FilePermissionRole.User;
+        modalError = null;
+    }
+
+    private void CloseShareModal()
+    {
+        selectedFileForSharing = null;
+        modalError = null;
+    }
+
+    private async Task GrantPermissionAsync()
+    {
+        if (selectedFileForSharing == null) return;
+
+        var authState = await AuthStateProvider.GetAuthenticationStateAsync();
+        var currentUserIdClaim = authState.User.FindFirst(ClaimTypes.NameIdentifier)?.Value;
+
+        if (string.IsNullOrEmpty(currentUserIdClaim) || !Guid.TryParse(currentUserIdClaim, out var currentUserId))
+        {
+            modalError = "Authorization error: Missing valid user ID in claims.";
+            return;
+        }
+
+        modalError = null;
+        isSubmitting = true;
+
+        try
+        {
+            if (targetType == "User")
+            {
+                if (string.IsNullOrWhiteSpace(userEmailInput))
+                {
+                    modalError = "Please enter an email address.";
+                    isSubmitting = false;
+                    return;
+                }
+
+                var targetUserId = await UsersService.GetUserIdByEmailAsync(userEmailInput.Trim(), currentUserId);
+                if (targetUserId == null)
+                {
+                    modalError = $"User with email '{userEmailInput}' was not found (or you cannot share with yourself).";
+                    isSubmitting = false;
+                    return;
+                }
+
+                var request = new GiveUsersFilePermissionDTO
+                {
+                    FileId = selectedFileForSharing.Id,
+                    UserId = currentUserId,
+                    UserIds = new List<Guid> { targetUserId.Value },
+                    Role = selectedRole
+                };
+
+                await FilesService.GiveUsersFilePermissionAsync(request);
+                successMessage = $"Permission granted to {userEmailInput} for '{selectedFileForSharing.Name}'.";
+            }
+            else
+            {
+                if (!selectedGroupId.HasValue || selectedGroupId == Guid.Empty)
+                {
+                    modalError = "Please select a group from the list.";
+                    isSubmitting = false;
+                    return;
+                }
+
+                var request = new GiveGroupsFilePermissionDTO
+                {
+                    FileId = selectedFileForSharing.Id,
+                    UserId = currentUserId,
+                    GroupIds = new List<Guid> { selectedGroupId.Value }
+                };
+
+                await FilesService.GiveGroupsFileAccessAsync(request);
+
+                var selectedGroup = userGroups?.FirstOrDefault(g => g.Id == selectedGroupId.Value);
+                var groupName = selectedGroup?.Name ?? "Selected group";
+                successMessage = $"Access granted to group '{groupName}' for '{selectedFileForSharing.Name}'.";
+            }
+
+            CloseShareModal();
+        }
+        catch (Exception ex)
+        {
+            modalError = $"Failed to grant permission: {ex.Message}";
+        }
+        finally
+        {
+            isSubmitting = false;
         }
     }
 

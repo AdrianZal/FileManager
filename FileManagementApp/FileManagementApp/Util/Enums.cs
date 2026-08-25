@@ -22,6 +22,7 @@ public enum OperationType : short
     Upload = 0,
     Download = 1,
     Delete = 2,
+    PermissionChange = 3,
 }
 
 public enum FileVisibility : short

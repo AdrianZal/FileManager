@@ -78,9 +78,9 @@
                 Directory.CreateDirectory(uploadsFolder);
             }
 
-			var fileId = Guid.NewGuid();
+            var fileId = Guid.CreateVersion7();
             var fileName = selectedFile.Name;
-            var filePath = Path.Combine(uploadsFolder, new Guid().ToString() + fileName);
+            var filePath = Path.Combine(uploadsFolder, fileId.ToString() + fileName);
 
             {
                 await using var fs = new FileStream(filePath, FileMode.Create);

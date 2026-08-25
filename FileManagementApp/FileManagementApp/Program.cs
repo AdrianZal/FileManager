@@ -49,6 +49,7 @@ namespace FileManagementApp
             builder.Services.AddScoped<IAuthService, AuthService>();
             builder.Services.AddScoped<IGroupsService, GroupsService>();
             builder.Services.AddScoped<IFilesService, FilesService>();
+            builder.Services.AddScoped<IUsersService, UsersService>();
             builder.Services.AddScoped<IPasswordHasher<User>, PasswordHasher<User>>();
 
             builder.Services.AddControllers();

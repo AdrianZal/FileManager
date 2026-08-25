@@ -6,6 +6,7 @@
 @using Microsoft.AspNetCore.Components.Authorization
 @inject FileManagementApp.Services.IGroupsService GroupsService
 @inject AuthenticationStateProvider AuthStateProvider
+@inject NavigationManager NavigationManager
 
 <div class="container mt-4">
     <div class="d-flex justify-content-between align-items-center mb-4">
@@ -14,6 +15,17 @@
             <i class="bi bi-plus-lg"></i> New Group
         </a>
     </div>
+
+    @if (groups != null && groups.Count > 0)
+    {
+        <div class="mb-4">
+            <input type="text"
+                   class="form-control"
+                   placeholder="Search groups by name..."
+                   @bind="searchQuery"
+                   @bind:event="oninput" />
+        </div>
+    }
 
     @if (!string.IsNullOrEmpty(errorMessage))
     {
@@ -35,18 +47,31 @@
             You do not belong to any groups yet. <a href="/groups/create" class="alert-link">Create your first group</a>.
         </div>
     }
+    else if (FilteredGroups.Count == 0)
+    {
+        <div class="alert alert-warning text-center" role="alert">
+            No groups match your search query "@searchQuery".
+        </div>
+    }
     else
     {
         <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
-            @foreach (var group in groups)
+            @foreach (var group in FilteredGroups)
             {
                 <div class="col">
                     <div class="card h-100 shadow-sm border-0">
                         <div class="card-body">
-                            <h5 class="card-title text-primary fw-bold">@group.Name</h5>
+                            <h5 class="card-title text-primary fw-bold text-truncate" title="@group.Name">
+                                @group.Name
+                            </h5>
+                            <p class="card-text text-muted small mb-0">
+                                Created: @group.CreatedAt.ToString("g")
+                            </p>
                         </div>
                         <div class="card-footer bg-transparent border-top-0 text-end">
-                            <button class="btn btn-outline-secondary btn-sm">Go to files</button>
+                            <a href="/groups/@group.Id/files" class="btn btn-outline-secondary btn-sm">
+                                <i class="bi bi-folder2-open"></i> Go to files
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -58,6 +83,12 @@
 @code {
     private List<Group>? groups;
     private string? errorMessage;
+    private string searchQuery = string.Empty;
+
+    private List<Group> FilteredGroups =>
+        string.IsNullOrWhiteSpace(searchQuery)
+            ? (groups ?? new())
+            : groups?.Where(g => g.Name.Contains(searchQuery, StringComparison.OrdinalIgnoreCase)).ToList() ?? new();
 
     protected override async Task OnInitializedAsync()
     {

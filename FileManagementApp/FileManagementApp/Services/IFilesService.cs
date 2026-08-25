@@ -10,5 +10,6 @@ namespace FileManagementApp.Services
         Task GiveGroupsFileAccessAsync(GiveGroupsFilePermissionDTO request);
         Task UploadFileAsync(FileUploadDTO request);
         Task<(Stream FileStream, string MimeType, string FileName)> GetFileStreamAsync(Guid fileId, Guid userId);
+        Task<List<Models.File>> GetGroupFilesAsync(Guid groupId, Guid userId);
     }
 }

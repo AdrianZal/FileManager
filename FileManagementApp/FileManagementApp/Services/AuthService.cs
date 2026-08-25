@@ -34,7 +34,7 @@ namespace FileManagementApp.Services
 
             var user = new User
             {
-                Id = Guid.NewGuid(),
+                Id = Guid.CreateVersion7(),
                 FirstName = request.FirstName,
                 LastName = request.LastName,
                 Email = request.Email,

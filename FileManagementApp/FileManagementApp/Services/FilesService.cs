@@ -72,6 +72,8 @@ namespace FileManagementApp.Services
                 }
             }
             await context.SaveChangesAsync();
+
+            await LogDB(request.UserId, request.FileId, OperationType.PermissionChange, $"User '{request.UserId}' granted access to file '{request.FileId}' for users: {string.Join(", ", request.UserIds)}.");
         }
 
         public async Task GiveGroupsFileAccessAsync(GiveGroupsFilePermissionDTO request)
@@ -123,6 +125,8 @@ namespace FileManagementApp.Services
                 }
             }
             await context.SaveChangesAsync();
+
+            await LogDB(request.UserId, request.FileId, OperationType.PermissionChange, $"User '{request.UserId}' granted access to file '{request.FileId}' for groups: {string.Join(", ", request.GroupIds)}.");
         }
 
         public async Task UploadFileAsync(FileUploadDTO request)
@@ -158,6 +162,8 @@ namespace FileManagementApp.Services
 
             await context.FilePermissions.AddAsync(ownerPermission);
             await context.SaveChangesAsync();
+
+            await LogDB(request.OwnerId, request.FileId, OperationType.Upload, $"File '{request.FileName}' uploaded by '{request.OwnerId}'.");
         }
 
         public async Task<(Stream FileStream, string MimeType, string FileName)> GetFileStreamAsync(Guid fileId, Guid userId)
@@ -192,7 +198,49 @@ namespace FileManagementApp.Services
             var stream = new FileStream(file.StoragePath, FileMode.Open, FileAccess.Read, FileShare.Read);
             var mimeType = !string.IsNullOrEmpty(file.MimeType) ? file.MimeType : "application/octet-stream";
 
+            await LogDB(userId, fileId, OperationType.Download, $"File '{file.Name}' downloaded by '{userId}'.");
+
             return (stream, mimeType, file.Name);
+        }
+
+        public async Task<List<Models.File>> GetGroupFilesAsync(Guid groupId, Guid userId)
+        {
+            var isMember = await context.GroupMembers
+                .AnyAsync(gm => gm.GroupId == groupId && gm.UserId == userId);
+
+            if (!isMember)
+            {
+                throw new UnauthorizedAccessException("You are not a member of this group.");
+            }
+
+            var files = await context.GroupFilePermissions
+                .Where(gfp => gfp.GroupId == groupId)
+                .Select(gfp => gfp.File)
+                .ToListAsync();
+
+            return files;
+        }
+
+        private async Task LogDB(Guid userId, Guid fileId, OperationType type,string details)
+        {
+            try
+            {
+                FileHistory log = new FileHistory
+                {
+                    Id = Guid.CreateVersion7(),
+                    UserId = userId,
+                    FileId = fileId,
+                    OperationType = (short)type,
+                    Details = details,
+                    OperationDate = DateTimeOffset.UtcNow
+                };
+                await context.FileHistories.AddAsync(log);
+                await context.SaveChangesAsync();
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Failed to log operation: {ex.Message}");
+            }
         }
     }
 }

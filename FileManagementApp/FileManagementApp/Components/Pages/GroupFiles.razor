@@ -1,0 +1,132 @@
+﻿@page "/groups/{groupId:guid}/files"
+@rendermode InteractiveServer
+@attribute [Microsoft.AspNetCore.Authorization.Authorize]
+@using System.Security.Claims
+@using FileManagementApp.Models
+@using FileManagementApp.Services
+@using Microsoft.AspNetCore.Components.Authorization
+@inject IFilesService FilesService
+@inject AuthenticationStateProvider AuthStateProvider
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <a href="/groups" class="btn btn-outline-secondary">
+            <i class="bi bi-arrow-left"></i> Back to Groups
+        </a>
+    </div>
+
+    @if (files != null && files.Count > 0)
+    {
+        <div class="mb-4">
+            <input type="text"
+                   class="form-control"
+                   placeholder="Search files by name..."
+                   @bind="searchQuery"
+                   @bind:event="oninput" />
+        </div>
+    }
+
+    @if (!string.IsNullOrEmpty(errorMessage))
+    {
+        <div class="alert alert-danger" role="alert">
+            @errorMessage
+        </div>
+    }
+    else if (files == null)
+    {
+        <div class="text-center mt-5">
+            <div class="spinner-border text-primary" role="status">
+                <span class="visually-hidden">Loading...</span>
+            </div>
+        </div>
+    }
+    else if (files.Count == 0)
+    {
+        <div class="alert alert-info text-center" role="alert">
+            No files have been shared with this group yet.
+        </div>
+    }
+    else if (FilteredFiles.Count == 0)
+    {
+        <div class="alert alert-warning text-center" role="alert">
+            No files match your search query "@searchQuery".
+        </div>
+    }
+    else
+    {
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+            @foreach (var file in FilteredFiles)
+            {
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary fw-bold text-truncate" title="@file.Name">
+                                @file.Name
+                            </h5>
+                            <p class="card-text text-muted small mb-1">
+                                Size: @FormatFileSize(file.SizeBytes)
+                            </p>
+                            <p class="card-text text-muted small mb-0">
+                                Type: @(string.IsNullOrEmpty(file.MimeType) ? "Unknown" : file.MimeType)
+                            </p>
+                        </div>
+                        <div class="card-footer bg-transparent border-top-0 d-flex justify-content-between align-items-center">
+                            <span class="text-muted small">Updated: @file.UpdatedAt.ToString("g")</span>
+                            <a href="/api/files/download/@file.Id" class="btn btn-outline-secondary btn-sm" target="_top">
+                                <i class="bi bi-download"></i> Download
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>
+
+@code {
+    [Parameter]
+    public Guid GroupId { get; set; }
+
+    private List<FileManagementApp.Models.File>? files;
+    private string? errorMessage;
+    private string searchQuery = string.Empty;
+
+    private List<FileManagementApp.Models.File> FilteredFiles =>
+        string.IsNullOrWhiteSpace(searchQuery)
+            ? (files ?? new())
+            : files?.Where(f => f.Name.Contains(searchQuery, StringComparison.OrdinalIgnoreCase)).ToList() ?? new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        try
+        {
+            var authState = await AuthStateProvider.GetAuthenticationStateAsync();
+            var userIdClaim = authState.User.FindFirst(ClaimTypes.NameIdentifier)?.Value;
+
+            if (string.IsNullOrEmpty(userIdClaim) || !Guid.TryParse(userIdClaim, out var userId))
+            {
+                errorMessage = "Authorization error: Missing valid user ID in claims.";
+                return;
+            }
+
+            files = await FilesService.GetGroupFilesAsync(GroupId, userId);
+        }
+        catch (Exception ex)
+        {
+            errorMessage = $"Error fetching group files: {ex.Message}";
+        }
+    }
+
+    private string FormatFileSize(long bytes)
+    {
+        string[] suffixes = { "B", "KB", "MB", "GB", "TB" };
+        int counter = 0;
+        decimal number = bytes;
+        while (Math.Round(number / 1024) >= 1)
+        {
+            number /= 1024;
+            counter++;
+        }
+        return $"{number:n1} {suffixes[counter]}";
+    }
+}
